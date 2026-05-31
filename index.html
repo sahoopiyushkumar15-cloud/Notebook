@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notebook</title>
+</head>
+<style>
+    body{
+        font-family:Arial, Helvetica, sans-serif;
+        max-width: 600px;
+        margin:40px auto;
+        padding: 20px;
+        background-color: #f9f5f5;
+    }
+    input,textarea{
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 20px;
+    }
+    button{
+        padding: 7px 20px;
+        background-color: #f5f2f2;
+        border-radius: 50px;
+        cursor: pointer;
+    }
+    #Save{
+        display: block;
+        margin: 0 auto;
+    }
+    #heading{
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 55px;
+    font-weight: bold;
+}
+    button:hover{
+        background-color:#d6e9f1;}
+   .note-card {
+        width:100%;
+        background: white;
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 4px;
+    }
+</style>
+<body>
+    <img src="http://worldone.in/cdn/shop/files/61j79ojXV8L._SL1280_1024x1024.jpg?v=1758010348" alt="" width="100">
+    <div>
+        <h1 id="heading">NotesKeeper</h1>
+    </div>
+    <div>
+        <input type="text" id="notestitle" placeholder="Notes Title"> 
+    </div>
+    <br>
+    <div>
+    <textarea name="" id="notecontent" placeholder="Write your content here" rows="10"></textarea>
+    </div>
+    <br>
+    <div >
+        <button id="Save">Save</button>
+    </div>
+    <hr>
+    <div>
+        <h2>
+            Your Notes
+        </h2>
+        <div id="NotesContainer">
+            <p id="emptymessage">
+                No notes available
+            </p>
+        </div>
+    </div>
+    <div>
+        <button id="prevBtn">
+            Previous
+        </button>
+        <span id="Pageinfo">
+            Page 1
+        </span>
+        <button id="Nextbutton">
+            Next
+        </button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
